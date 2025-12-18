@@ -1,0 +1,21 @@
+fileFormatVersion: 2
+guid: 4902794dcfdb47ebb7a651e2e52abd3a
+timeCreated: 1685320141
+licenseType: Free
+TrueTypeFontImporter:
+  serializedVersion: 4
+  fontSize: 16
+  forceTextureCase: -2
+  characterSpacing: 0
+  characterPadding: 1
+  includeFontData: 1
+  fontName: "Monaco"
+  fontNames:
+  - Monaco
+  fallbackFontReferences: []
+  customCharacters:
+  fontRenderingMode: 0
+  ascentCalculationMode: 1
+  userData:
+  assetBundleName: 
+  assetBundleVariant: 

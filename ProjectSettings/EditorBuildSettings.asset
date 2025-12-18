@@ -1,0 +1,215 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/UnityAnalytics.unity
+    guid: e26800b9b70d548fa908236806348257
+  - enabled: 1
+    path: Assets/_App/Scenes/Splash.unity
+    guid: b00b836781a8b3b46a991274807a8e9c
+  - enabled: 1
+    path: Assets/_App/Scenes/InazumaStore.unity
+    guid: 389db9ea74b57284784970499885c791
+  - enabled: 1
+    path: Assets/_App/Scenes/Training/Training.unity
+    guid: a827bacc628091b40a1808d78e53efcb
+  - enabled: 1
+    path: Assets/_App/Scenes/GameScene 1/GameScene 1.unity
+    guid: aeee2a7a9fbf01142b156f3f4be52566
+  - enabled: 1
+    path: Assets/_App/Scenes/GameScene 2/GameScene 2.unity
+    guid: e607a9b24bf414c43bf16bb770551fd3
+  - enabled: 1
+    path: Assets/_App/Scenes/GameScene 3/GameScene 3.unity
+    guid: cd2078e082bc4a446af3e9b02ed25570
+  - enabled: 1
+    path: Assets/_App/Scenes/GameScene 4/GameScene 4.unity
+    guid: bd15c56eba5871b4c8c5da81b2e0fb08
+  - enabled: 1
+    path: Assets/_App/Scenes/GameScene 5/GameScene 5.unity
+    guid: fea662129a6135042951a5c82021bd55
+  - enabled: 1
+    path: Assets/_App/Scenes/GameScene 6/GameScene 6.unity
+    guid: fee12660507b6d448ba98b4b0ff5c7c1
+  - enabled: 1
+    path: Assets/_App/Scenes/GameScene 7/GameScene 7.unity
+    guid: ba642d18f36489440be81dff323c334e
+  - enabled: 1
+    path: Assets/_App/Scenes/GameScene 8/GameScene 8.unity
+    guid: 425c6eea49c054e4aaf8eaab86143169
+  - enabled: 1
+    path: Assets/_App/Scenes/GameScene 9/GameScene 9.unity
+    guid: 6d74730e57fcf344dba4f2eee4e59095
+  - enabled: 1
+    path: Assets/_App/Scenes/GameScene 10/GameScene 10.unity
+    guid: 2196d425ce8e32b49ba56175b5ddddfb
+  - enabled: 1
+    path: Assets/_App/Scenes/GameScene 11/GameScene 11.unity
+    guid: de33c8c923d3794439317338b655fcee
+  - enabled: 1
+    path: Assets/_App/Scenes/GameScene 12/GameScene 12.unity
+    guid: 9d73304009dba1542926820a7e7e18db
+  - enabled: 1
+    path: Assets/_App/Scenes/GameScene 13/GameScene 13.unity
+    guid: 5d9479d4b9250f642b784dfa510be295
+  - enabled: 1
+    path: Assets/_App/Scenes/GameScene 14/GameScene 14.unity
+    guid: 573563061c4827f448eb2099773cd468
+  - enabled: 1
+    path: Assets/_App/Scenes/GameScene 15/GameScene 15.unity
+    guid: 0ef305e55bd1064419f21708296c8ff9
+  - enabled: 1
+    path: Assets/_App/Scenes/GameScene 16/GameScene 16.unity
+    guid: 691ad9075b9172f46ad7938bd54945a6
+  - enabled: 1
+    path: Assets/_App/Scenes/GameScene 17/GameScene 17.unity
+    guid: b1a9a4054a12f8a45bacbfc6fca81ca6
+  - enabled: 1
+    path: Assets/_App/Scenes/GameScene 18/GameScene 18.unity
+    guid: bbd6cde19cfbbc343b5f61feee35551d
+  - enabled: 1
+    path: Assets/_App/Scenes/GameScene 19/GameScene 19.unity
+    guid: 7c5244d5040a02347873be519a4def17
+  - enabled: 1
+    path: Assets/_App/Scenes/GameScene 20/GameScene 20.unity
+    guid: 04f8be1ea550ea94ebd7b45200ec4f65
+  - enabled: 1
+    path: Assets/_App/Scenes/GameScene 21/GameScene 21.unity
+    guid: c75da6d499ca61e4bb2a440bdf1270a1
+  - enabled: 1
+    path: Assets/_App/Scenes/GameScene 22/GameScene 22.unity
+    guid: e8d03f69a6424b34ebc163cc05a483d8
+  - enabled: 1
+    path: Assets/_App/Scenes/GameScene 23/GameScene 23.unity
+    guid: f5783bc0a4b15724b9f0c68ec0759ff0
+  - enabled: 1
+    path: Assets/_App/Scenes/GameScene 24/GameScene 24.unity
+    guid: 08b2bb633c999a5458b7f45bad5e1574
+  - enabled: 1
+    path: Assets/_App/Scenes/GameScene 25/GameScene 25.unity
+    guid: 1eae647e1f27532458789af4c3d1b63a
+  - enabled: 1
+    path: Assets/_App/Scenes/GameScene 25/GameScene 26.unity
+    guid: 3a73462d3baf6494fa1c4c2c99f62b54
+  - enabled: 1
+    path: Assets/_App/Scenes/GameScene 27/GameScene 27.unity
+    guid: 79e8063744ab33a4ea22686d229d584b
+  - enabled: 1
+    path: Assets/_App/Scenes/GameScene 28/GameScene 28.unity
+    guid: 5297c9dd8ea95e34380c928ecff4c9e6
+  - enabled: 1
+    path: Assets/_App/Scenes/GameScene 29/GameScene 29.unity
+    guid: ca15fec6f48fdf94dad5555c1828a40b
+  - enabled: 1
+    path: Assets/_App/Scenes/GameScene 30/GameScene 30.unity
+    guid: a9b56fa40466961418c64ec620e3a804
+  - enabled: 1
+    path: Assets/_App/Scenes/GameScene 31/GameScene 31.unity
+    guid: f135fc00a7b6fd446a2dc825171c0faa
+  - enabled: 1
+    path: Assets/_App/Scenes/GameScene 32/GameScene 32.unity
+    guid: f79f95b40955ef544a81fe921b5d4559
+  - enabled: 1
+    path: Assets/_App/Scenes/GameScene 33/GameScene 33.unity
+    guid: 4b8ca02daf0e4b443887819c5aff24b8
+  - enabled: 1
+    path: Assets/_App/Scenes/GameScene 34/GameScene 34.unity
+    guid: 41954f8e52bce7549beb81a755c09dc1
+  - enabled: 1
+    path: Assets/_App/Scenes/GameScene 35/GameScene 35.unity
+    guid: 977c13e55cd6a6a4d9b86b6831307e5f
+  - enabled: 1
+    path: Assets/_App/Scenes/GameScene 36/GameScene 36.unity
+    guid: 8f218836b493e324d992b44d14bf499d
+  - enabled: 1
+    path: Assets/_App/Scenes/GameScene 37/GameScene 37.unity
+    guid: 700d1d0a21752bd408be6c5f20e1762f
+  - enabled: 1
+    path: Assets/_App/Scenes/GameScene 38/GameScene 38.unity
+    guid: 4ec6e16975a312d4ca9e765d12e9b67e
+  - enabled: 1
+    path: Assets/_App/Scenes/GameScene 39/GameScene 39.unity
+    guid: 29e7594d9ed891142a283d30721cedeb
+  - enabled: 1
+    path: Assets/_App/Scenes/GameScene 40/GameScene 40.unity
+    guid: 18f3c3801994a954491e01b402e5244a
+  - enabled: 1
+    path: Assets/_App/Scenes/GameScene 41/GameScene 41.unity
+    guid: 5f1527a54cf2f0e4fa0da3521b750180
+  - enabled: 1
+    path: Assets/_App/Scenes/GameScene 42/GameScene 42.unity
+    guid: fb26476229475b94aa2cb6f08f7078a5
+  - enabled: 1
+    path: Assets/_App/Scenes/GameScene 43/GameScene 43.unity
+    guid: a7b202d8eca90204db4c4f7ea25d73c4
+  - enabled: 1
+    path: Assets/_App/Scenes/GameScene 44/GameScene 44.unity
+    guid: 1b0e48baf39265c4cad34cd64f7d258b
+  - enabled: 1
+    path: Assets/_App/Scenes/GameScene 45/GameScene 45.unity
+    guid: 1ea7faa75b28b0a4ca85383f6c626760
+  - enabled: 1
+    path: Assets/_App/Scenes/GameScene 46/GameScene 46.unity
+    guid: 72057d2e3642e144384996533ace5f32
+  - enabled: 1
+    path: Assets/_App/Scenes/GameScene 47/GameScene 47.unity
+    guid: b0046fb1496905e44b6f5a194f52659a
+  - enabled: 1
+    path: Assets/_App/Scenes/GameScene 48/GameScene 48.unity
+    guid: 77480ac319240494ea26e54e44e7189c
+  - enabled: 1
+    path: Assets/_App/Scenes/GameScene 49/GameScene 49.unity
+    guid: 1bcb695a8f65c784b846c0a1bf3631b8
+  - enabled: 1
+    path: Assets/_App/Scenes/GameScene 50/GameScene 50.unity
+    guid: db309e9acae277841a275ef0af1c66f3
+  - enabled: 1
+    path: Assets/_App/Scenes/GameScene 51/GameScene 51.unity
+    guid: 3d6b1e76a4d61204dadd2b2f1160e803
+  - enabled: 1
+    path: Assets/_App/Scenes/GameScene 52/GameScene 52.unity
+    guid: e6a78847cdc4c5e4b951fa054871cf42
+  - enabled: 1
+    path: Assets/_App/Scenes/GameScene 53/GameScene 53.unity
+    guid: a0ad8acede5ae9f4285f3ab04eddfa05
+  - enabled: 1
+    path: Assets/_App/Scenes/GameScene 54/GameScene 54.unity
+    guid: a41ea59bf4206634a9c90ff626ad7716
+  - enabled: 1
+    path: Assets/_App/Scenes/GameScene 55/GameScene 55.unity
+    guid: 42fbe341bd83e764292806f23991ff23
+  - enabled: 1
+    path: Assets/_App/Scenes/GameScene 56/GameScene 56.unity
+    guid: 19f38a4d922557c4797dc6393bed3538
+  - enabled: 1
+    path: Assets/_App/Scenes/GameScene 57/GameScene 57.unity
+    guid: 7aec6dc4d88bf5f42949431d02c5e63a
+  - enabled: 1
+    path: Assets/_App/Scenes/GameScene 58/GameScene 58.unity
+    guid: ba68ae6cab274d74ca89343a2096e3a5
+  - enabled: 1
+    path: Assets/_App/Scenes/GameScene 59/GameScene 59.unity
+    guid: ada9894f0081be3418ddbfa9065c033d
+  - enabled: 1
+    path: Assets/_App/Scenes/GameScene 60/GameScene 60.unity
+    guid: 01c39f4e1c9fdd547b3a340fc933541d
+  - enabled: 1
+    path: Assets/_App/Scenes/GameScene 61/GameScene 61.unity
+    guid: 01ffcf49890b904469477116a768e7b8
+  - enabled: 1
+    path: Assets/_App/Scenes/GameScene 62/GameScene 62.unity
+    guid: d43164752c1b35c48a8715085a95c740
+  - enabled: 1
+    path: Assets/_App/Scenes/GameScene 63/GameScene 63.unity
+    guid: b32c8220ddda8ea45acdf53f8070cff9
+  - enabled: 1
+    path: Assets/_App/Scenes/GameScene 64/GameScene 64.unity
+    guid: d6eb36e5a3eedf941be17251e0775e2e
+  - enabled: 1
+    path: Assets/_App/Scenes/GameScene 65/GameScene 65.unity
+    guid: c3c812d6529ca4349afe89cfa441fc62
+  m_configObjects: {}
